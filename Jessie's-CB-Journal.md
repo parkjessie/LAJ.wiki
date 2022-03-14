@@ -1,3 +1,3 @@
 # Jessie's Collegeboard Journal
-**Week 0**
-**Week 1**
+## **Week 0**
+## **Week 1**
